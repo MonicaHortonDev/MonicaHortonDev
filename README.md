@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello, I'm MonicaHortonDev
 
-<!--
-**MonicaHortonDev/MonicaHortonDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer who is into fantasy books
 
-Here are some ideas to get you started:
+> Making bits behave. | Self-taught programmer • Julia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off the clock
+
+- ⚡ I read changelogs for fun.
+
+### On my radar
+
+- CLI design
+- distributed systems
+- web performance
+
+### Beyond code
+
+- Loves kayaking and birdwatching
+- Collecting hobbies faster than time
+
+### Spoken languages
+
+- Speaks Romanian
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
